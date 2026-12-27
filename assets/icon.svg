@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" width="512" height="512">
+  <!-- v2 2026-12-13: same idea as v1 (open book, marked line, spark), drawn bolder so it reads at 48 px:
+       two thick lines per page, a full-width marker bar, a larger spark. Everything inside the 66 dp safe circle.
+       The Play icon shows the 72 x 72 area a launcher shows (viewBox 18 18 72 72), so it matches the adaptive icon. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5A4AE0"/><stop offset="1" stop-color="#3B2DB4"/>
+    </linearGradient>
+  </defs>
+  <rect width="108" height="108" fill="url(#bg)"/>
+  <path d="M54,51 C47,45 37,44 27,46 L27,79 C37,77 47,78 54,84 C61,78 71,77 81,79 L81,46 C71,44 61,45 54,51 Z" fill="#2A1F86" opacity="0.5"/>
+  <path d="M54,48 C47,42 37,41 28,43 L28,76 C37,74 47,75 54,81 Z" fill="#FFF8EF"/>
+  <path d="M54,48 C61,42 71,41 80,43 L80,76 C71,74 61,75 54,81 Z" fill="#F3EADB"/>
+  <rect x="57" y="52.6" width="20.5" height="8.6" rx="2.4" fill="#FFD45C"/>
+  <g stroke="#4B3BD1" stroke-width="3.4" stroke-linecap="round" fill="none">
+    <path d="M33.5,56 L48.5,57.4"/><path d="M33.5,66 L45,67"/>
+    <path d="M60.5,57.4 L74.5,56"/><path d="M60.5,67 L71,66"/>
+  </g>
+  <path d="M54,23 Q55.8,30.6 63.5,32.3 Q55.8,34 54,41.6 Q52.2,34 44.5,32.3 Q52.2,30.6 54,23 Z" fill="#FFD45C"/>
+</svg>

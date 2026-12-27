@@ -1,0 +1,579 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graspwell: AI reading assistant and EPUB &amp; PDF reader with free read aloud</title>
+<meta name="description" content="Graspwell is an AI reading assistant for Android. Open an EPUB or PDF, long-press any text and AI explains it in plain words. Free read aloud, highlights and notes. No account, no ads.">
+<!-- SITE URL: the address below (https://graspwell.matrabhed.com/) is a placeholder.
+     Do not edit it by hand. Run  ./set-url.sh https://your-final-address/  (see README.md). -->
+<link rel="canonical" href="https://graspwell.matrabhed.com/">
+<meta name="theme-color" content="#FFF8EF">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="assets/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Graspwell">
+<meta property="og:title" content="Graspwell: don't just read it. Understand it.">
+<meta property="og:description" content="An AI reading assistant inside a calm EPUB and PDF reader for Android. Long-press any text and AI explains it in plain words. Free read aloud. No account, no ads.">
+<meta property="og:url" content="https://graspwell.matrabhed.com/">
+<meta property="og:image" content="https://graspwell.matrabhed.com/assets/og-graspwell.jpg?v=1">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Graspwell: don't just read it. Understand it. A drawing of a book page with one highlighted sentence and a card that explains it in plain words.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Graspwell: don't just read it. Understand it.">
+<meta name="twitter:description" content="An AI reading assistant inside a calm EPUB and PDF reader for Android. Long-press any text and AI explains it in plain words. Free read aloud. No account, no ads.">
+<meta name="twitter:image" content="https://graspwell.matrabhed.com/assets/og-graspwell.jpg?v=1">
+<meta name="twitter:image:alt" content="Graspwell: don't just read it. Understand it. A drawing of a book page with one highlighted sentence and a card that explains it in plain words.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap">
+<link rel="stylesheet" href="styles.css?v=1">
+<script src="assets/play.js?v=1" defer></script>
+<script type="application/ld+json" id="ld-app">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Graspwell",
+  "alternateName": "Graspwell AI Reading Assistant",
+  "description": "Graspwell is an AI reading assistant built into an EPUB and PDF reader for Android. Long-press a sentence or paragraph and the AI explains it in plain words, gives a real-life example, practical steps, or related works to read next. Read aloud is free and unlimited, using the phone's own voices. It also has highlights, notes, bookmarks and a Notebook. No account and no ads.",
+  "url": "https://graspwell.matrabhed.com/",
+  "image": "https://graspwell.matrabhed.com/assets/icon-192.png",
+  "operatingSystem": "Android",
+  "applicationCategory": "BookApplication",
+  "applicationSubCategory": "Books & Reference",
+  "installUrl": "https://play.google.com/store/apps/details?id=com.matrabhed.graspwell",
+  "isAccessibleForFree": true,
+  "inLanguage": "en",
+  "featureList": [
+    "Opens DRM-free EPUB and PDF files",
+    "Long-press any text for AI help: Explain, Example, Apply, Sources",
+    "Free, unlimited read aloud with the phone's own voices; the spoken sentence glows on the page",
+    "Book page style with a two-page spread, page curl and optional paper sounds",
+    "Themes: Paper, Sepia, Night and OLED black",
+    "Highlights, notes, bookmarks and a Notebook that exports as Markdown or PDF",
+    "Chapter summaries and quizzes from your highlights (Pro)",
+    "No account, no ads; books stay on the phone"
+  ],
+  "author": { "@type": "Organization", "name": "Matrabhed" },
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "Graspwell Free",
+      "price": "0",
+      "priceCurrency": "USD",
+      "description": "The full reader, unlimited read aloud, highlights, notes, Notebook and 5 AI taps a day."
+    },
+    {
+      "@type": "Offer",
+      "name": "Graspwell Pro, monthly",
+      "price": "7.99",
+      "priceCurrency": "USD",
+      "description": "100 AI taps a day, chapter summaries and quizzes from your highlights. Billed every month through Google Play."
+    },
+    {
+      "@type": "Offer",
+      "name": "Graspwell Pro, yearly",
+      "price": "49.99",
+      "priceCurrency": "USD",
+      "description": "100 AI taps a day, chapter summaries and quizzes from your highlights. Billed every year through Google Play. Starts with a 7-day free trial for new subscribers."
+    }
+  ]
+}
+</script>
+<!-- FAQ_JSONLD_START (made from the visible FAQ by tools/faq_jsonld.py; do not edit by hand) -->
+<script type="application/ld+json" id="ld-faq">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Graspwell?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Graspwell is an AI reading assistant built into an EPUB and PDF reader for Android. You read or listen to your book, and when a line is hard you long-press it and the AI explains the text in plain words. It can also give a real-life example, practical steps, or related works to read next."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work with PDF?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Graspwell opens both PDF and EPUB files. Read aloud and the AI help work in both. The files must not be locked by a store's copy protection (DRM)."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is read aloud really free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Read aloud is free and has no limit, for EPUB and PDF. It uses the text-to-speech voices already on your phone, so it does not use up your AI taps and you don't need Pro."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does the AI see?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only what you send with a tap. Explain, Example, Apply and Sources send the passage you picked and the book's title and author, never the whole book. If you tap Explain while listening, the sentence before and after is sent too, so the AI understands the line. A chapter summary (Pro) sends that chapter's text, and a quiz (Pro) sends your highlights from that chapter. Nothing is sent in the background. The privacy policy has the full list."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can it open Kindle books?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Books bought in a bookstore app are usually locked by that store's copy protection (DRM), and Graspwell can't open locked books. It tells you when a book is locked. Graspwell reads DRM-free EPUB and PDF files."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I need an account?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. There is no account and no sign-in. Your books, highlights and notes stay on your phone, and there are no ads."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is free and what is Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Free forever: the full reader, unlimited read aloud, highlights, notes, the Notebook and 5 AI taps a day. Graspwell Pro gives you 100 AI taps a day, chapter summaries and quizzes made from your highlights. Pro costs $7.99 a month or $49.99 a year in the US; Google Play shows the price for your country."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a free trial, and how do I cancel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The yearly Pro plan starts with a 7-day free trial for new subscribers. You can cancel any time in Google Play, under Payments and subscriptions. The app reminds you 2 days before a trial ends or a plan renews."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work on tablets?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Graspwell has layouts for tablets. When you hold a tablet sideways, Book page style shows two pages side by side, like an open book."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can the AI be wrong?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. AI answers are made by a computer and can be wrong. Use them to understand a passage faster, and check anything important."
+      }
+    }
+  ]
+}
+</script>
+<!-- FAQ_JSONLD_END -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="32" height="32">Graspwell</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#how">How it works</a>
+      <a href="#listen">Read aloud</a>
+      <a href="#book">Book feel</a>
+      <a href="#notes">Notes</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <!-- The Play link lives in ONE place: assets/play.js. Every [data-play] element gets it. -->
+    <a class="btn btn-ink btn-sm" data-play>Get the app</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <p class="pill"><img src="assets/icon.svg" alt="" width="22" height="22">Graspwell for Android</p>
+        <h1>Don't just read it. <span>Understand it.</span></h1>
+        <p class="lead">Graspwell is an AI reading assistant inside a calm EPUB and PDF reader for Android. When a line is hard, long-press it and the AI explains the text in plain words. Read aloud is free.</p>
+        <div class="actions">
+          <a class="btn btn-ink btn-lg" data-play><img src="assets/play-logo.png" alt="" width="18" height="20"><span>Get it on Google Play</span></a>
+          <a class="btn btn-line btn-lg" href="#how">See how it works</a>
+        </div>
+        <ul class="trust">
+          <li>Free read aloud</li>
+          <li>No account</li>
+          <li>No ads</li>
+          <li>Books stay on your phone</li>
+        </ul>
+      </div>
+
+      <figure class="art-fig hero-art">
+        <div class="art" role="img" aria-label="Drawing of a book page from Meditations. One sentence is selected. A small bar above it offers Explain, Example, Apply and Sources. A card below explains the sentence in one line: Life is short and unpredictable, so we must understand its fleeting nature.">
+          <div class="page" aria-hidden="true">
+            <p class="run-head">Meditations · Book II</p>
+            <p class="bk">This thou must always bear in mind, what is the nature of the whole, and what is my nature.</p>
+            <div class="selbar">
+              <span class="chip c-sun">Explain</span><span class="chip c-sky">Example</span><span class="chip c-mint">Apply</span><span class="chip c-rose">Sources</span>
+            </div>
+            <p class="bk"><mark class="sel">Of human life the time is a point, and the substance is in a flux, and the perception dull, and the composition of the whole body subject to putrefaction, and the soul a whirl, and fortune hard to divine, and fame a thing devoid of judgement.</mark></p>
+            <div class="sheet">
+              <p class="over">In one line</p>
+              <p class="one">Life is short and unpredictable, so we must understand its fleeting nature.</p>
+              <p class="over">Key terms</p>
+              <p class="term"><b>flux</b> constant change or movement</p>
+              <p class="term"><b>whirl</b> a rapid movement or confusion</p>
+            </div>
+          </div>
+        </div>
+        <figcaption>Drawing, not a screenshot. The answer is a real one from the app.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ IN SHORT (plain facts, easy to quote) ============ -->
+  <section class="sec sec-tight" id="about">
+    <div class="wrap">
+      <div class="short">
+        <div>
+          <p class="kicker">In short</p>
+          <h2>What is Graspwell?</h2>
+          <p class="body">Graspwell is an Android app for reading books. It is a book reader with AI built in: it opens EPUB and PDF files, reads them aloud for free, and explains any sentence or paragraph you long-press. It is made for students, book clubs and anyone reading classics, nonfiction or study texts.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Works on</dt><dd>Android phones and tablets</dd></div>
+          <div><dt>Opens</dt><dd>EPUB and PDF files without copy protection (DRM)</dd></div>
+          <div><dt>Free</dt><dd>The full reader, unlimited read aloud, highlights, notes and 5 AI taps a day</dd></div>
+          <div><dt>Pro</dt><dd>$7.99 a month or $49.99 a year, with a 7-day free trial on the yearly plan</dd></div>
+          <div><dt>Account</dt><dd>None. No sign-in, no ads</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="sec" id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">How it works</p>
+        <h2>Stuck on a line? <em>Long-press it.</em></h2>
+        <p class="body">Long-press a sentence or a paragraph in your book and pick what you need. The answer opens right there, so you never leave the page. Every answer starts with a one-line summary.</p>
+      </div>
+      <ol class="steps">
+        <li><span class="num">1</span><b>Open a book</b><small>Pick an EPUB or PDF from your phone. A free classic, Meditations by Marcus Aurelius, is already in your library.</small></li>
+        <li><span class="num">2</span><b>Long-press a hard line</b><small>Drag to choose a sentence or a paragraph. A small bar appears above it.</small></li>
+        <li><span class="num">3</span><b>Pick one of four</b><small>Explain, Example, Apply or Sources. Answers you have opened are saved on your phone, so they open again at once.</small></li>
+      </ol>
+      <div class="acts">
+        <article class="act a-sun">
+          <h3>Explain</h3>
+          <p>What the text means, in simple words, with the key terms explained.</p>
+          <p class="sample"><span>Real answer</span>"Life is short and unpredictable, so we must understand its fleeting nature."</p>
+        </article>
+        <article class="act a-sky">
+          <h3>Example</h3>
+          <p>A real-life example of the idea. Tap "Another example" for a new angle.</p>
+          <p class="sample"><span>Real answer</span>"Mentally prepare for challenging people to keep your peace."</p>
+        </article>
+        <article class="act a-mint">
+          <h3>Apply</h3>
+          <p>Practical steps to use the idea in your own life.</p>
+          <p class="sample"><span>Real answer</span>"Reflect on how you can respond calmly when faced with these traits during your day."</p>
+        </article>
+        <article class="act a-rose">
+          <h3>Sources</h3>
+          <p>Related public works to read next, when you want to go deeper.</p>
+        </article>
+      </div>
+      <p class="fine">The sample answers are real answers the app gave for lines from Meditations. AI answers are made by a computer and can be wrong, so check anything important.</p>
+    </div>
+  </section>
+
+  <!-- ============ READ ALOUD ============ -->
+  <section class="sec" id="listen">
+    <div class="wrap split">
+      <div class="split-copy">
+        <p class="kicker k-mint">Free read aloud</p>
+        <h2>Listen to any book. <em>Free, with no limit.</em></h2>
+        <p class="body">Graspwell reads EPUB and PDF books aloud with the voices already on your phone (text to speech). There is no listening limit and you don't need Pro.</p>
+        <ul class="ticks">
+          <li><b>Follow along.</b> The sentence being spoken glows on the page, and the page keeps up.</li>
+          <li><b>Your pace.</b> Change the speed, set a sleep timer, and add more voices in Android's text-to-speech settings.</li>
+          <li><b>Screen off is fine.</b> It keeps playing in the background, with player controls in the notification.</li>
+          <li><b>Heard a hard line?</b> Tap Explain in the player and the AI explains the line being read.</li>
+        </ul>
+      </div>
+      <figure class="art-fig">
+        <div class="art" role="img" aria-label="Drawing of a book page while read aloud plays. One sentence glows yellow: All these things happen to them by reason of their ignorance of what is good and evil. Below is a player bar with a pause button, a speed chip, a sleep timer chip and an Explain line button.">
+          <div class="page" aria-hidden="true">
+            <p class="run-head">Meditations · Book II</p>
+            <p class="bk">Begin the morning by saying to thyself, I shall meet with the busybody, the ungrateful, arrogant, deceitful, envious, unsocial. <mark class="spoken">All these things happen to them by reason of their ignorance of what is good and evil.</mark></p>
+            <div class="player">
+              <span class="pp"><i></i><i></i></span>
+              <span class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+              <span class="chip c-plain">1.0×</span>
+              <span class="chip c-plain">Sleep timer</span>
+              <span class="chip c-sun">Explain line</span>
+            </div>
+          </div>
+        </div>
+        <figcaption>Drawing, not a screenshot.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ REAL BOOK FEEL ============ -->
+  <section class="sec" id="book">
+    <div class="wrap split split-rev">
+      <div class="split-copy">
+        <p class="kicker k-rose">A real book feel</p>
+        <h2>A page that feels <em>like paper.</em></h2>
+        <p class="body">Turn on Book page style and your book looks printed: two pages side by side with a spine, paper texture, a page curl that follows your finger, and optional paper sounds. It is on by default on tablets held sideways, and you can switch it on anywhere.</p>
+        <ul class="ticks">
+          <li><b>Four themes.</b> Paper, Sepia, Night and OLED black.</li>
+          <li><b>Your type.</b> Text size, fonts, line spacing and margins, with changes shown live.</li>
+          <li><b>Find your place.</b> Table of contents and search inside a book.</li>
+          <li><b>EPUB and PDF.</b> Open files from your phone, or use "Open with" and share from other apps.</li>
+        </ul>
+        <ul class="themes" aria-label="Reading themes">
+          <li><span class="sw sw-paper" aria-hidden="true">Aa</span>Paper</li>
+          <li><span class="sw sw-sepia" aria-hidden="true">Aa</span>Sepia</li>
+          <li><span class="sw sw-night" aria-hidden="true">Aa</span>Night</li>
+          <li><span class="sw sw-oled" aria-hidden="true">Aa</span>OLED black</li>
+        </ul>
+      </div>
+      <figure class="art-fig">
+        <div class="art art-spread" role="img" aria-label="Drawing of an open book with two pages, a shaded spine in the middle and the corner of the right page curling up.">
+          <div class="spread" aria-hidden="true">
+            <div class="lp">
+              <p class="run-head">Meditations</p>
+              <p class="bk bk-j"><span class="drop">I</span>n the morning when thou risest unwillingly, let this thought be present: I am rising to the work of a human being.</p>
+                            <p class="pno">62</p>
+            </div>
+            <div class="rp">
+              <p class="run-head">Book V</p>
+              <p class="bk bk-j">Why then am I dissatisfied if I am going to do the things for which I exist and for which I was brought into the world?</p>
+              <p class="bk bk-j">Or have I been made for this, to lie in the bed-clothes and keep myself warm?</p>
+              <p class="pno">63</p>
+              <span class="curl"></span>
+            </div>
+          </div>
+        </div>
+        <figcaption>Drawing, not a screenshot.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ HIGHLIGHTS AND NOTES ============ -->
+  <section class="sec" id="notes">
+    <div class="wrap split">
+      <div class="split-copy">
+        <p class="kicker k-sky">Book highlights and notes</p>
+        <h2>Mark it. <em>Keep it.</em></h2>
+        <p class="body">Highlight like you would with a marker pen, write a note beside the line, and find everything again later in one place.</p>
+        <ul class="ticks">
+          <li><b>Marker highlights</b> in several colours, with undo.</li>
+          <li><b>Notes</b> on any highlight, and margin notes in Book page style.</li>
+          <li><b>Bookmarks</b> with a ribbon or a folded corner.</li>
+          <li><b>Draw on the page</b> with a stylus.</li>
+          <li><b>Notebook.</b> Every highlight, note and bookmark of a book in one place. Share it as Markdown or PDF.</li>
+          <li><b>A daily reading goal</b> of 5, 15, 30 or 60 minutes, with your streak. Reading and listening both count.</li>
+        </ul>
+      </div>
+      <figure class="art-fig">
+        <div class="art" role="img" aria-label="Drawing of a book page with a red ribbon bookmark, one sentence highlighted in green and another in yellow, and a small note card that says: Read this again before the exam.">
+          <div class="page page-notes" aria-hidden="true">
+            <span class="ribbon"></span>
+            <p class="run-head">Meditations · Book III</p>
+            <p class="bk"><mark class="hl-mint">We must make haste then, not only because we are daily nearer to death,</mark> but also because the conception of things and the understanding of them cease first.</p>
+            <div class="note">
+              <p class="over">Your note</p>
+              <p class="hand">Read this again before the exam.</p>
+            </div>
+            <p class="bk">Short then is the time which every man lives, <mark class="hl-sun">and small the nook of the earth where he lives.</mark></p>
+            <div class="swatches"><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s4"></i><span>Undo</span></div>
+          </div>
+        </div>
+        <figcaption>Drawing, not a screenshot.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============ PRO + PRICING ============ -->
+  <section class="sec" id="pricing">
+    <div class="wrap">
+      <div class="sec-head center">
+        <p class="kicker">Free and Pro</p>
+        <h2>Free to read and listen. <em>Pro to study.</em></h2>
+        <p class="body">The reader, read aloud, highlights and notes are free forever. Pro adds more AI taps and two study tools that help you remember a book.</p>
+      </div>
+
+      <div class="pro-tools">
+        <article class="tool">
+          <p class="tag t-pro">Pro</p>
+          <h3>Chapter summary</h3>
+          <p>The key ideas of a chapter in about a minute.</p>
+          <ol class="ideas" aria-label="Example: real summary of Meditations, Book III">
+            <li>Life is short, and our ability to think clearly may fade over time.</li>
+            <li>Death is inevitable, and we should accept it as part of life.</li>
+            <li>Live with purpose, simplicity, and virtue, free from negative emotions.</li>
+          </ol>
+          <p class="fine">Three of the five ideas the app gave for Meditations, Book III.</p>
+        </article>
+        <article class="tool">
+          <p class="tag t-pro">Pro</p>
+          <h3>Quizzes from your highlights</h3>
+          <p>Questions made from the lines you marked, with review on day 1, 3 and 7 so it sticks.</p>
+          <div class="quiz" aria-label="Example: a real quiz question from the app">
+            <p class="q">What does the author suggest about the urgency of understanding life?</p>
+            <p class="opt">We should take our time to learn.</p>
+            <p class="opt ok">We need to hurry to understand before it's too late.</p>
+            <p class="opt">Understanding comes naturally over time.</p>
+          </div>
+          <p class="fine">A real question the app made from one highlight. Three of its four choices are shown.</p>
+        </article>
+      </div>
+
+      <div class="plans">
+        <article class="plan">
+          <h3>Free</h3>
+          <p class="price"><b>$0</b><span>forever</span></p>
+          <ul>
+            <li>The full EPUB and PDF reader</li>
+            <li>Unlimited read aloud</li>
+            <li>Highlights, notes and Notebook</li>
+            <li>5 AI taps a day</li>
+          </ul>
+        </article>
+        <article class="plan plan-best">
+          <p class="tag">7-day free trial</p>
+          <h3>Pro, yearly</h3>
+          <p class="price"><b>$49.99</b><span>a year</span></p>
+          <ul>
+            <li>Everything in Free</li>
+            <li>100 AI taps a day</li>
+            <li>Chapter summaries</li>
+            <li>Quizzes from your highlights</li>
+          </ul>
+        </article>
+        <article class="plan">
+          <h3>Pro, monthly</h3>
+          <p class="price"><b>$7.99</b><span>a month</span></p>
+          <ul>
+            <li>Everything in Free</li>
+            <li>100 AI taps a day</li>
+            <li>Chapter summaries</li>
+            <li>Quizzes from your highlights</li>
+          </ul>
+        </article>
+      </div>
+      <p class="fine center">Prices in US dollars. Google Play shows the final price for your country. The free trial is for new subscribers on the yearly plan. Cancel any time in Google Play. The app reminds you 2 days before a trial ends or a plan renews.</p>
+    </div>
+  </section>
+
+  <!-- ============ PRIVACY ============ -->
+  <section class="sec" id="privacy">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Privacy</p>
+        <h2>Your books stay <em>on your phone.</em></h2>
+        <p class="body">You don't make an account and nothing is uploaded when you read or listen. The AI only gets text when you tap an AI action.</p>
+      </div>
+      <ul class="privacy-grid">
+        <li><span class="pi" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg></span><b>Stays on your phone</b><small>Your books, highlights, notes and bookmarks are kept on your phone. We have no copy.</small></li>
+        <li><span class="pi" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><b>No account</b><small>No sign-in, no email, no profile. Open it and read.</small></li>
+        <li><span class="pi" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4.5h10l4 4v11H5z"/><path d="M8.5 12h7M8.5 15.5h4.5"/></svg></span><b>Only the passage you pick</b><small>An AI tap sends the passage you picked and the book's title and author. Never the whole book.</small></li>
+        <li><span class="pi" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5.6 5.6l12.8 12.8"/></svg></span><b>No ads</b><small>No adverts and no advertising ID. Your data is not sold.</small></li>
+      </ul>
+      <p class="fine">Two Pro tools send a little more, only when you ask: a chapter summary sends that chapter's text, and a quiz sends your highlights from that chapter. The app also sends usage statistics and crash reports, which never contain book text. All the details are in the <a href="privacy.html">privacy policy</a>.</p>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="sec" id="faq">
+    <div class="wrap faq-wrap">
+      <div class="sec-head">
+        <p class="kicker">FAQ</p>
+        <h2>Questions</h2>
+        <p class="body">Something else on your mind? Write to <a href="mailto:abdulhady.aariyan@gmail.com">abdulhady.aariyan@gmail.com</a>.</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>What is Graspwell?</summary>
+          <p>Graspwell is an AI reading assistant built into an EPUB and PDF reader for Android. You read or listen to your book, and when a line is hard you long-press it and the AI explains the text in plain words. It can also give a real-life example, practical steps, or related works to read next.</p>
+        </details>
+        <details>
+          <summary>Does it work with PDF?</summary>
+          <p>Yes. Graspwell opens both PDF and EPUB files. Read aloud and the AI help work in both. The files must not be locked by a store's copy protection (DRM).</p>
+        </details>
+        <details>
+          <summary>Is read aloud really free?</summary>
+          <p>Yes. Read aloud is free and has no limit, for EPUB and PDF. It uses the text-to-speech voices already on your phone, so it does not use up your AI taps and you don't need Pro.</p>
+        </details>
+        <details>
+          <summary>What does the AI see?</summary>
+          <p>Only what you send with a tap. Explain, Example, Apply and Sources send the passage you picked and the book's title and author, never the whole book. If you tap Explain while listening, the sentence before and after is sent too, so the AI understands the line. A chapter summary (Pro) sends that chapter's text, and a quiz (Pro) sends your highlights from that chapter. Nothing is sent in the background. The <a href="privacy.html">privacy policy</a> has the full list.</p>
+        </details>
+        <details>
+          <summary>Can it open Kindle books?</summary>
+          <p>No. Books bought in a bookstore app are usually locked by that store's copy protection (DRM), and Graspwell can't open locked books. It tells you when a book is locked. Graspwell reads DRM-free EPUB and PDF files.</p>
+        </details>
+        <details>
+          <summary>Do I need an account?</summary>
+          <p>No. There is no account and no sign-in. Your books, highlights and notes stay on your phone, and there are no ads.</p>
+        </details>
+        <details>
+          <summary>What is free and what is Pro?</summary>
+          <p>Free forever: the full reader, unlimited read aloud, highlights, notes, the Notebook and 5 AI taps a day. Graspwell Pro gives you 100 AI taps a day, chapter summaries and quizzes made from your highlights. Pro costs $7.99 a month or $49.99 a year in the US; Google Play shows the price for your country.</p>
+        </details>
+        <details>
+          <summary>Is there a free trial, and how do I cancel?</summary>
+          <p>The yearly Pro plan starts with a 7-day free trial for new subscribers. You can cancel any time in Google Play, under Payments and subscriptions. The app reminds you 2 days before a trial ends or a plan renews.</p>
+        </details>
+        <details>
+          <summary>Does it work on tablets?</summary>
+          <p>Yes. Graspwell has layouts for tablets. When you hold a tablet sideways, Book page style shows two pages side by side, like an open book.</p>
+        </details>
+        <details>
+          <summary>Can the AI be wrong?</summary>
+          <p>Yes. AI answers are made by a computer and can be wrong. Use them to understand a passage faster, and check anything important.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CLOSING CTA ============ -->
+  <section class="sec closing">
+    <div class="wrap">
+      <div class="closing-card">
+        <img src="assets/icon.svg" alt="" width="88" height="88" loading="lazy">
+        <h2>Don't just read it. Understand it.</h2>
+        <p>An EPUB and PDF reader with free read aloud, and AI that explains any line you long-press. No account, no ads.</p>
+        <a class="btn btn-sun btn-lg" data-play><img src="assets/play-logo.png" alt="" width="18" height="20"><span>Get it on Google Play</span></a>
+        <noscript><p class="noscript">Search for "Graspwell" on Google Play.</p></noscript>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="./"><img src="assets/icon.svg" alt="" width="28" height="28" loading="lazy">Graspwell</a>
+    <nav aria-label="Footer">
+      <a data-play>Google Play</a>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="mailto:abdulhady.aariyan@gmail.com">abdulhady.aariyan@gmail.com</a>
+    </nav>
+    <p class="fine">© 2026 Matrabhed. Graspwell reads DRM-free EPUB and PDF files. Google Play is a trademark of Google LLC.</p>
+  </div>
+</footer>
+</body>
+</html>

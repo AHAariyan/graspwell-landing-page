@@ -1,0 +1,47 @@
+<!doctype html>
+<!-- Source of assets/og-graspwell.jpg (the 1200x630 link preview). Re-render with headless Chrome:
+     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu --hide-scrollbars \
+       --force-device-scale-factor=1 --virtual-time-budget=6000 --window-size=1200,630 --screenshot=/tmp/og.png og-share.html
+     sips -s format jpeg -s formatOptions 88 /tmp/og.png --out assets/og-graspwell.jpg -->
+<html lang="en"><head><meta charset="utf-8"><title>Graspwell share image</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Figtree:wght@400;600;700&family=Literata:opsz,wght@7..72,400&display=block">
+<style>
+  html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
+  body { font-family: "Figtree", system-ui, sans-serif; color: #1F1A2E; background: #FFF8EF; position: relative; }
+  .panel { position: absolute; right: 0; top: 0; width: 520px; height: 630px; background: linear-gradient(150deg, #5A4AE0, #3B2DB4); border-radius: 48px 0 0 48px; }
+  .spark { position: absolute; right: 448px; top: 36px; width: 72px; height: 72px; background: #FFD45C;
+    clip-path: polygon(50% 0, 59% 41%, 100% 50%, 59% 59%, 50% 100%, 41% 59%, 0 50%, 41% 41%); }
+  .copy { position: absolute; left: 72px; top: 70px; width: 580px; }
+  .brand { display: flex; align-items: center; gap: 16px; font: 800 36px/1 "Bricolage Grotesque", sans-serif; letter-spacing: -.02em; }
+  .brand img { width: 72px; height: 72px; border-radius: 18px; }
+  h1 { font: 800 78px/1 "Bricolage Grotesque", sans-serif; letter-spacing: -.035em; margin: 44px 0 26px; }
+  h1 span { color: #4B3BD1; display: block; }
+  p { font-size: 26px; line-height: 1.4; color: #5E566B; margin: 0; }
+  .chips { display: flex; gap: 10px; margin-top: 30px; }
+  .chips b { font-size: 20px; padding: 10px 18px; border-radius: 999px; background: #fff; border: 1px solid #DCCFBD; }
+  .page { position: absolute; right: 60px; top: 78px; width: 380px; background: #FBF8F1; border-radius: 26px; padding: 30px 28px 26px; box-sizing: border-box;
+    box-shadow: 0 30px 60px -24px rgba(15, 10, 60, .7); transform: rotate(2deg); }
+  .rh { font: 700 12px/1 "Figtree"; letter-spacing: .14em; text-transform: uppercase; color: #6B655C; margin-bottom: 16px; }
+  .bk { font: 400 19px/1.55 "Literata", Georgia, serif; color: #1C1B1A; margin: 0 0 14px; }
+  .bk mark { background: #DCD5FF; color: inherit; padding: 2px 0; border-radius: 3px; }
+  .bar { display: flex; gap: 6px; background: #1F1A2E; padding: 7px; border-radius: 22px; width: fit-content; margin-bottom: 12px; }
+  .bar b { font-size: 14px; padding: 9px 12px; border-radius: 999px; }
+  .sheet { background: #fff; border-radius: 20px; padding: 18px; box-shadow: 0 -3px 0 #FFD45C, 0 10px 30px -12px rgba(31,26,46,.35); margin: 18px -8px -6px; }
+  .over { font: 700 12px/1 "Figtree"; letter-spacing: .08em; text-transform: uppercase; color: #5E566B; margin-bottom: 8px; }
+  .one { font: 700 21px/1.28 "Bricolage Grotesque", sans-serif; color: #1F1A2E; }
+</style></head>
+<body>
+  <div class="panel"></div><div class="spark"></div>
+  <div class="copy">
+    <div class="brand"><img src="assets/icon.svg" alt="">Graspwell</div>
+    <h1>Don't just read it. <span>Understand it.</span></h1>
+    <p>AI reading assistant and EPUB &amp; PDF reader for Android, with free read aloud.</p>
+    <div class="chips"><b>Free read aloud</b><b>No account</b><b>No ads</b></div>
+  </div>
+  <div class="page">
+    <div class="rh">Meditations · Book II</div>
+    <div class="bar"><b style="background:#FFD45C;color:#3D2C00">Explain</b><b style="background:#D3E6FF;color:#0B2F5C">Example</b><b style="background:#BFEFD7;color:#00391F">Apply</b><b style="background:#FFD3DD;color:#5C0F24">Sources</b></div>
+    <p class="bk"><mark>Of human life the time is a point, and the substance is in a flux, and the perception dull, and fortune hard to divine…</mark></p>
+    <div class="sheet"><div class="over">In one line</div><div class="one">Life is short and unpredictable, so we must understand its fleeting nature.</div></div>
+  </div>
+</body></html>

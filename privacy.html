@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="app-name" content="Graspwell">
+<title>Graspwell · Privacy Policy</title>
+<!-- DRAFT 2026-12-12, local only. PLACEHOLDER canonical: https://ahaariyan.github.io/Graspwell-Privacy-Policy/ (same pattern as the other apps). -->
+<link rel="canonical" href="https://graspwell.matrabhed.com/privacy.html">
+<meta name="description" content="Privacy policy for Graspwell, an Android EPUB and PDF reader with free read-aloud and AI help. No account; books, highlights and notes stay on the phone. An AI tap sends only the passage you picked and the book title.">
+<style>
+  :root { --bg:#ffffff; --fg:#1b1530; --muted:#4a4360; --accent:#3a4bd8; --card:#f1f3ff; --line:#dfe3f5; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#14141c; --fg:#ececf5; --muted:#a6a8bf; --accent:#9fabff; --card:#1e2030; --line:#2f3247; }
+  }
+  * { box-sizing:border-box; }
+  body { background:var(--bg); color:var(--fg); font:17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin:0; padding:32px 16px 48px; }
+  main { max-width:760px; margin:0 auto; }
+  h1 { color:var(--accent); font-size:2rem; line-height:1.2; margin:0 0 8px; }
+  h2 { font-size:1.2rem; margin:32px 0 8px; }
+  p, li { margin:0 0 10px; }
+  ul { padding-left:1.2em; }
+  a { color:var(--accent); }
+  code { font-size:.92em; }
+  .meta { color:var(--muted); font-size:.95rem; margin-bottom:24px; }
+  .summary { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 20px; }
+  .summary p:last-child { margin-bottom:0; }
+  .table-wrap { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; font-size:.95rem; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  th { color:var(--muted); font-weight:600; }
+  .draft { background:#fff1c7; color:#1b1530; border-radius:10px; padding:10px 14px; font-size:.95rem; }
+  footer { margin-top:40px; color:var(--muted); font-size:.9rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Graspwell · Privacy Policy</h1>
+<p class="meta">Effective date: 15 December 2026 · App: Graspwell (Android, package <code>com.matrabhed.graspwell</code>)</p>
+
+<div class="summary">
+  <p><strong>In short:</strong> Graspwell is a book reader. There is <strong>no account and no sign-in</strong>. Your books, highlights, notes, bookmarks and drawings <strong>stay on your phone</strong>. Read-aloud uses your phone's own text-to-speech.</p>
+  <p>When you ask the AI for help, Graspwell sends <strong>only the passage you picked</strong> (with Explain line while listening, also the sentence before and after it; or one chapter for a chapter summary, or your highlights for a quiz) and the book's title to our server, which asks OpenAI's API for the answer. <strong>The book text is not stored or logged on our server.</strong> Graspwell also sends usage statistics and crash reports (Firebase); they are always on and never contain book text. No ads, and we sell no data.</p>
+</div>
+
+<h2>1. Who we are</h2>
+<p>Graspwell is an Android app published by an independent developer, Matrabhed ("we", "us"). Contact details are at the end of this policy.</p>
+
+<h2>2. What stays on your phone</h2>
+<ul>
+  <li>The books you open (EPUB and PDF files), your library, reading position and reading settings.</li>
+  <li>Highlights, notes, ink drawings, bookmarks and your Notebook. Sharing the Notebook as Markdown or PDF happens only when you choose to, through Android's share sheet.</li>
+  <li>Your daily goal, streak, reading and listening minutes, and quiz review dates.</li>
+  <li>AI answers you have already received, so they open again without a new request.</li>
+</ul>
+<p>We have no copy of any of this. App data is excluded from Android cloud backup and from device-to-device transfer (<code>allowBackup="false"</code> and backup rules that exclude every app folder).</p>
+
+<h2 id="ai">3. AI help: what is sent, and where</h2>
+<p>AI help runs only when you tap an AI action. Nothing is sent in the background, and never a whole book. Each request goes from the app to our AI server over HTTPS.</p>
+<div class="table-wrap"><table>
+  <tr><th>Action</th><th>Text sent</th></tr>
+  <tr><td>Explain, Example, Apply, Suggested reading</td><td>The passage you selected (at most 1,500 characters) and, if known, the chapter title</td></tr>
+  <tr><td>Explain line (while listening)</td><td>The sentence being read aloud (at most 1,500 characters), plus the sentence just before it and the one just after it (at most 400 characters each) so the AI understands the line in context, and the chapter title</td></tr>
+  <tr><td>Chapter summary (Pro)</td><td>The text of one chapter (at most 6,000 characters per request; long chapters are sent in parts) and its title</td></tr>
+  <tr><td>Quiz (Pro)</td><td>Your highlights from that chapter (at most 20)</td></tr>
+</table></div>
+<p>With every request the app also sends: the book's title and author (from the book file), a fingerprint of the book file (a SHA-256 hash, which cannot be turned back into the book), and an anonymous device ID that our server created for this install (it is not linked to your name, email or Google account).</p>
+<ul>
+  <li><strong>Who answers:</strong> our server runs on Microsoft Azure and passes the text to the <strong>OpenAI API</strong> (OpenAI, L.L.C.), which returns the answer. OpenAI processes this as our service provider under its <a href="https://openai.com/policies/business-terms/">business terms</a>: it does not use API data to train its models, and it may keep the request for up to 30 days only to detect abuse (<a href="https://platform.openai.com/docs/guides/your-data">OpenAI: your data</a>). If OpenAI is unavailable or we change providers, the same text may instead go to the <strong>Google Gemini API (paid tier)</strong> under the <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a>, where Google also does not use the content to improve its products. We will update this page before adding any other AI provider.</li>
+  <li><strong>Your device's own address</strong> (IP) reaches our server as with any internet request; it is used only for the abuse limits below and is not stored.</li>
+  <li><strong>What our server keeps:</strong> no book text. It does not store or log the passage, chapter, highlights, title or author. It keeps (a) the anonymous device ID with a hashed secret, (b) daily counters of how many AI taps were used, and (c) the AI <em>answers</em>, stored under a hash so the same question is not paid for twice. A cached answer is not linked to your device ID and holds no personal information. Server logs hold only event names, sizes, token counts, costs and timings.</li>
+  <li><strong>Abuse limits:</strong> to stop floods of requests, the server briefly counts requests per device and per network address in memory; these counters are not stored or logged.</li>
+  <li><strong>Copyright:</strong> the AI is told to use its own words and never reproduce long passages from your book.</li>
+</ul>
+<p>AI answers are generated by a computer and can be wrong. Check anything important.</p>
+
+<h2>4. Usage statistics and crash reports</h2>
+<p>Graspwell uses Google Analytics for Firebase and Firebase Crashlytics, both from Google, to learn which features are used and why the app crashes. They are part of how the app works: always on, with no setting to turn them off.</p>
+<p>These reports contain <strong>event names and small values</strong>, never book text, titles, highlights or notes. Examples: a screen was viewed, a book was imported (EPUB or PDF, size in MB), a book failed to open (reason code), a reader setting changed, a highlight or bookmark was added, search was used (number of hits, grouped), a daily goal was set, the paywall was shown, a purchase started, Google Play's rating card was requested or skipped (and why). Firebase also collects standard technical information: device model, Android version, app version, approximate location (country and region, worked out from the IP address, never GPS) and a random app-instance identifier, and Crashlytics collects crash logs and device state at the time of a crash. Google processes this data under its <a href="https://policies.google.com/privacy">privacy policy</a> and the <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>. Graspwell does not use the advertising ID (it is removed from the app) and turns off ad personalization signals.</p>
+
+<h2>5. Purchases and app updates</h2>
+<p>Graspwell Pro is a Google Play subscription (monthly or yearly; the yearly plan can start with a free trial). Google handles payment; we never see your card details. When you have Pro, the app sends the Play purchase token to our server so it can ask Google Play whether the subscription is active and give you the Pro AI allowance; the server keeps the token and the last answer from Play for that purpose. The app reminds you with a notification 2 days before a trial ends or a plan renews. Cancel any time in Google Play → Payments &amp; subscriptions. Graspwell also uses Google Play's in-app update service, and Google Play's in-app review service, which may occasionally show Google's rating card after a good moment (such as finishing a chapter); any rating you give goes to Google Play, not to us.</p>
+
+<h2>6. Permissions</h2>
+<ul>
+  <li><strong>Internet</strong> and <strong>network state</strong>: AI help, purchases, statistics and crash reports.</li>
+  <li><strong>Notifications</strong>: the read-aloud player and the subscription reminder.</li>
+  <li><strong>Foreground service (media playback)</strong> and <strong>keep awake</strong>: so read-aloud keeps playing with the screen off.</li>
+  <li><strong>Run at startup</strong>: added by Android's WorkManager so scheduled reminders survive a restart.</li>
+  <li><strong>Google Play billing</strong> and <strong>install referrer</strong>: purchases, and (Firebase) how the app was installed.</li>
+</ul>
+<p>Books are opened through Android's file picker, "Open with" or share, so Graspwell does <strong>not</strong> ask for access to your storage. It does not ask for contacts, location, microphone, camera, SMS or call logs.</p>
+
+<h2>7. What we do not do</h2>
+<ul>
+  <li>No account, no sign-in, no profile.</li>
+  <li>No upload of whole books, your library, highlights (except for a quiz you ask for) or notes.</li>
+  <li>No advertising and no advertising identifiers.</li>
+  <li>No selling or sharing of personal data for others' marketing.</li>
+</ul>
+
+<h2 id="delete">8. Your choices and deleting your data</h2>
+<ul>
+  <li><strong>Data on your phone</strong> is removed by uninstalling, or in Android Settings → Apps → Graspwell → Storage → <em>Clear storage</em>. Removing a book from the library removes it from Graspwell.</li>
+  <li><strong>AI data:</strong> don't use the AI actions and nothing is sent. The server's device record and counters are tied only to a random device ID; uninstalling loses that ID for good.</li>
+  <li><strong>Usage statistics and crash reports</strong> are linked only to a random app-instance identifier, which uninstalling removes. Google deletes analytics data automatically after its retention period.</li>
+  <li><strong>Ask us:</strong> email <a href="mailto:abdulhady.aariyan@gmail.com?subject=Graspwell%20data%20deletion%20request">abdulhady.aariyan@gmail.com</a> with the subject "Graspwell data deletion request". We reply within 30 days and delete any data we hold that can be linked to you.</li>
+</ul>
+
+<h2>9. Children</h2>
+<p>Graspwell is not directed at children under 13, and we do not knowingly collect their data.</p>
+
+<h2>10. Changes to this policy</h2>
+<p>If we change how Graspwell handles data, we will update this page and its effective date before the change ships.</p>
+
+<h2>11. Contact</h2>
+<p>Questions or requests: <a href="mailto:abdulhady.aariyan@gmail.com">abdulhady.aariyan@gmail.com</a></p>
+
+<footer><a href="./">← Back to Graspwell</a><br>© 2026 Graspwell. This policy covers the Graspwell Android app. Books protected by a store's copy protection (DRM) cannot be opened in Graspwell.</footer>
+</main>
+</body>
+</html>
