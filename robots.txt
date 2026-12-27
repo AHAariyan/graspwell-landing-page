@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ahaariyan.github.io/graspwell-landing-page/sitemap.xml
+Sitemap: https://graspwell.matrabhed.com/sitemap.xml
